@@ -1,0 +1,26 @@
+# Data files. Only the CC0 source file is shared.
+*.dta
+*.rds
+*.rda
+*.RData
+*.sav
+*.csv
+*.dat
+*.h5
+!SOURCE/penguins_raw.dta
+
+# Local working folders
+DERIVED/
+MPLUS/
+SHARE_DATA/
+WORK/
+
+# Rendered copies of the README
+/*.html
+/*_files/
+
+# System and editor files
+.DS_Store
+.Rhistory
+.Rproj.user/
+.vscode/
