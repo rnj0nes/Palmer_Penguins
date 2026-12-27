@@ -86,6 +86,20 @@ The script makes these changes. It does not change any measurement or drop any r
 
 These values come from `palmerpenguins` version 0.1.1.
 
+## Folder structure
+
+This folder follows the layout that the _AgentKit framework uses for data. _AgentKit is a set of rules and templates for using AI agents in data analysis. It keeps data files in five folders, apart from the analysis project, and each folder has one role.
+
+| Folder | Role |
+|---|---|
+| `SOURCE` | Data as received. Analysis code reads from it and never writes to it. |
+| `DERIVED` | Data sets built from `SOURCE` and kept for later use |
+| `WORK` | Interim files that any rerun may replace |
+| `SHARE_DATA` | Data the analyst has approved for sharing, placed there by hand |
+| `MPLUS` | Mplus input, data, and output files |
+
+This data set makes one exception: `get_penguins.R` writes `penguins_raw.dta` to `SOURCE`. The other four folders are empty in the GitHub repository. Each holds a `.gitkeep` file, because Git does not track empty folders.
+
 ## Source and terms
 
 Dr. Kristen Gorman and the Palmer Station LTER Program collected the data and made them available. The Environmental Data Initiative holds the original files, one per species. The `palmerpenguins` package is released under CC0, which places it in the public domain. The data file in this folder is a relabeled copy and stays under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). The package authors ask people who want to publish the data to contact Dr. Gorman first.
