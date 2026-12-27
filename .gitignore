@@ -9,11 +9,15 @@
 *.h5
 !SOURCE/penguins_raw.dta
 
-# Local working folders
-DERIVED/
-MPLUS/
-SHARE_DATA/
-WORK/
+# Working folders: share the empty folder, not its contents
+DERIVED/*
+!DERIVED/.gitkeep
+MPLUS/*
+!MPLUS/.gitkeep
+SHARE_DATA/*
+!SHARE_DATA/.gitkeep
+WORK/*
+!WORK/.gitkeep
 
 # Rendered copies of the README
 /*.html
